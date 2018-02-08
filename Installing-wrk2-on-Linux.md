@@ -1,5 +1,6 @@
 # Ubuntu/Debian (clean box)
 
+    sudo apt-get update
     sudo apt-get install build-essential libssl-dev git
     git clone https://github.com/giltene/wrk2.git
     cd wrk2
