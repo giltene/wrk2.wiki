@@ -7,5 +7,6 @@ Then modify Makefile:
 
 Remember about ```make clean``` before retrying to run ```make```
 
-Credit goes to @PiotrGoralczyk for his response at:
-https://github.com/wg/wrk/issues/186
+Credit goes to [@PiotrGoralczyk](https://github.com/PiotrGoralczyk) for his response at:
+https://github.com/wg/wrk/issues/186#issuecomment-196819089
+ 
