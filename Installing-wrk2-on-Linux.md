@@ -14,7 +14,7 @@ Installs the build tools, open ssl dev libs (including headers), and git. Then u
 
     sudo yum -y groupinstall 'Development Tools'
     sudo yum -y install openssl-devel git
-    git clone https://github.com/giltene/wrk2.gcit
+    git clone https://github.com/giltene/wrk2.git
     cd wrk2
     make
     # move the executable to somewhere in your PATH
