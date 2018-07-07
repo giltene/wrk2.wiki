@@ -12,10 +12,9 @@ Installs the build tools, open ssl dev libs (including headers), and git. Then u
 
 # CentOS / RedHat / Fedora
 
-    sudo  yum groupinstall 'Development Tools'
-    sudo yum install  openssl-devel
-    sudo yum install  git
-    git clone https://github.com/giltene/wrk2.git
+    sudo yum -y groupinstall 'Development Tools'
+    sudo yum -y install openssl-devel git
+    git clone https://github.com/giltene/wrk2.gcit
     cd wrk2
     make
     # move the executable to somewhere in your PATH
