@@ -1,3 +1,12 @@
+## Via Homebrew
+
+```
+brew tap jabley/homebrew-wrk2
+brew install --HEAD wrk2
+```
+
+## Building from source
+
 First run:
 ``` brew install openssl```
 
