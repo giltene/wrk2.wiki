@@ -18,6 +18,10 @@ Installs the build tools, open ssl dev libs (including headers), and git. Then u
     cd wrk2
     make
     # move the executable to somewhere in your PATH
+    # to find your PATH
+    sudo echo $PATH
+    # Select appropriate PATH
+    # CentOS 7 with cPanel PATH example: sudo cp wrk /usr/local/bin
     sudo cp wrk /somewhere/in/your/PATH
 
 Installs the build tools, open ssl dev libs (including headers), and git. Then uses git to download wrk and build.
