@@ -4,7 +4,7 @@
     sudo apt-get install -y build-essential libssl-dev git zlib1g-dev
     sudo git clone https://github.com/giltene/wrk2.git
     cd wrk2
-    make
+    sudo make
     # move the executable to somewhere in your PATH
     sudo cp wrk /usr/local/bin
 
